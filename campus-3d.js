@@ -3402,6 +3402,8 @@ uniform sampler2D roofPhoto; uniform sampler2D roofBlu; uniform vec2 roofRep; un
   // pezzi del retro della Ginestra (aula magna di Chimica): la geometria segue la scatola, così gradini, balaustrini e sbarre restano a misura
   const metalloScale = (pr) => (pr && /^#[0-9a-f]{6}$/i.test(String(pr.colore || '')) ? courtOnce('cu|metallo ' + pr.colore.toLowerCase(), () => stdMat({ color: pr.colore, roughness: 0.5, metalness: 0.45 }))
     : courtOnce('cu|ringhiera scale', () => stdMat({ color: '#2f3633', roughness: 0.45, metalness: 0.6 })));
+  // cancelli e staccionate: marrone rossiccio (segnalazione 10/11)
+  const metalloCancelli = (pr) => (pr && /^#[0-9a-f]{6}$/i.test(String(pr.colore || '')) ? metalloScale(pr) : courtOnce('cu|cancelli marrone', () => stdMat({ color: '#6e3a28', roughness: 0.5, metalness: 0.45 })));
   const meshUV = (m) => { planarUVs(m.geometry, 1); return m; };
   const CATALOGO_GINESTRA = {
     // gradini lungo x, quanti ne entrano a `pedata` (32 cm se manca); alzata = altezza / gradini, ma se viene oltre 19 cm la rampa parte da un plinto con alzate di 17 cm
@@ -3412,13 +3414,13 @@ uniform sampler2D roofPhoto; uniform sampler2D roofBlu; uniform vec2 roofRep; un
     }) },
     // staccionata metallica: montanti ogni 1,1 m al massimo, corrimano e corrente a 1 m e 0,5 m; con la scatola più alta di 1 m sale lungo x
     staccionata: { nome: 'Staccionata metallica (in pendenza se la scatola è alta più di 1 m)', crea: (pr) => group((g) => {
-      const [L, , H] = ductDims(pr, 2, 0.05, 1), rise = Math.max(0, H - 1), { box, add } = partAdder(g), mat = metalloScale(pr), y = (x) => (rise * (x + L / 2)) / L;
+      const [L, , H] = ductDims(pr, 2, 0.05, 1), rise = Math.max(0, H - 1), { box, add } = partAdder(g), mat = metalloCancelli(pr), y = (x) => (rise * (x + L / 2)) / L;
       const n = Math.max(1, Math.ceil(L / 1.1));
       for (let i = 0; i <= n; i += 1) { const x = Math.min(L / 2 - 0.025, Math.max(-L / 2 + 0.025, -L / 2 + (L * i) / n)); box(x - 0.025, x + 0.025, y(x), y(x) + 1, -0.025, 0.025, mat); }
       for (const hh of [1, 0.5]) { const len = Math.hypot(L, rise) - 0.02, bar = add(new THREE.BoxGeometry(len, 0.04, 0.04), mat, 0, rise / 2 + hh - 0.02, 0); bar.rotation.z = Math.atan2(rise, L); }
     }) },
     cancelloScala: { nome: 'Cancello metallico a sbarre', crea: (pr) => group((g) => {
-      const [L, , H] = ductDims(pr, 1.4, 0.05, 1.95), { box } = partAdder(g), mat = metalloScale(pr), nb = Math.max(2, Math.round(L / 0.12));
+      const [L, , H] = ductDims(pr, 1.4, 0.05, 1.95), { box } = partAdder(g), mat = metalloCancelli(pr), nb = Math.max(2, Math.round(L / 0.12));
       for (const x of [-L / 2, L / 2 - 0.05]) box(x, x + 0.05, 0, H, -0.025, 0.025, mat); // montanti fissi
       const leaf = new THREE.Group(), hx = -L / 2 + 0.05, lw = L - 0.1, lb = partAdder(leaf).box; // anta fra i montanti, cardine a sinistra
       leaf.position.x = hx; leaf.userData.anta = { punta: [lw, 0, 0] }; g.add(leaf);
@@ -4649,7 +4651,7 @@ void main() {
   }
   // anta di cancello a barre verticali lunga L lungo X: telaio, barre ogni 13 cm, rete fitta a richiesta
   function barGate(L, h, mesh) {
-    const g = new THREE.Group(), gate = courtOnce('cancello', () => stdMat({ color: 0x8a6b46, roughness: 0.6, metalness: 0.35 })), barGeo = new THREE.BoxGeometry(0.028, 1, 0.028);
+    const g = new THREE.Group(), gate = courtOnce('cancello', () => stdMat({ color: 0x6e3a28, roughness: 0.6, metalness: 0.35 })), barGeo = new THREE.BoxGeometry(0.028, 1, 0.028);
     for (const hh of [0.06, h]) { const r = new THREE.Mesh(new THREE.BoxGeometry(L, 0.05, 0.04), gate); r.position.set(L / 2, hh, 0); r.castShadow = true; g.add(r); }
     for (const xx of [0, L]) { const r = new THREE.Mesh(new THREE.BoxGeometry(0.05, h, 0.05), gate); r.position.set(xx, h / 2, 0); g.add(r); }
     for (let x = 0.12; x < L - 0.05; x += 0.13) { const b = new THREE.Mesh(barGeo, gate); b.scale.y = h; b.position.set(x, h / 2 + 0.03, 0); b.castShadow = true; g.add(b); }

@@ -1,0 +1,5 @@
+id,titolo,ente,url,data_accesso,epoca,edificio,categoria,formato,scala_risoluzione,crs,licenza,classe,limiti
+SAP-PM-6639,Fisica e il suo Museo,Sapienza,https://polomuseale.web.uniroma1.it/it/node/6639,2026-12-09,1935,Fisica,dimensioni storiche,HTML,,,,B,Non rappresenta necessariamente lo stato attuale
+SAP-PM-CHIMICA,Museo di Chimica,Sapienza,https://polomuseale.web.uniroma1.it/it/edificiomuseochimica,2026-12-09,1935,Chimica,dimensioni storiche,HTML,,,,B,Trasformazioni successive
+SAP-PM-ANTRO-STORIA,Storia del Museo di Antropologia,Sapienza,https://polomuseale.web.uniroma1.it/it/storia-del-museo-di-antropologia-giuseppe-sergi,2026-12-09,,Antropologia,ambienti museali,HTML,,,,B,Nessuna quota
+SAP-MAT-ARCH,Architettura dell edificio,Sapienza,https://www.mat.uniroma1.it/it/architettura-delledificio,2026-12-09,1935,Campus,urbanistica storica,HTML,,,,B,Larghezza storica da verificare sul terreno

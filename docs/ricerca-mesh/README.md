@@ -1,6 +1,6 @@
 # Corpus documentale — Città Universitaria Sapienza
 
-Archivio incrementale per il modello 3D georeferenziato del campus di Piazzale Aldo Moro. Include documentazione architettonica interna ed esterna pubblica e riutilizzabile. Non contiene ancora fonti validate: questo commit inizializza il metodo di raccolta.
+Archivio incrementale per il modello 3D georeferenziato del campus di Piazzale Aldo Moro. Include documentazione architettonica interna ed esterna pubblica e riutilizzabile. I registri CSV contengono evidenze documentali e misure con i rispettivi limiti; la presenza di una fonte non implica acquisizione delle geometrie.
 
 ## Struttura prevista
 

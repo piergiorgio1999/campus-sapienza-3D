@@ -12,3 +12,6 @@ Botanica,HBIM,SAP-IRIS-1528898,studio documentato,allegato riservato
 Mineralogia-Geologia,HBIM,SAP-IRIS-1528898,studio documentato,allegato riservato
 Mineralogia-Geologia,volumi,SAP-PM-MUST-ARCH,superficie e volume storici,rilievo contemporaneo mancante
 Mineralogia-Geologia,facciate,SAP-PM-MUST-ARCH,materiali e trasformazioni documentati,quote attuali mancanti
+Cappella,geometria,SAP-IRIS-1528887,studio di rilievo documentato,modelli e quote non acquisiti
+Botanica,volumi e facciate,SAP-ERB-BOT,corpo centrale curvo e ali basse,dimensioni attuali mancanti
+Botanica,trasformazioni,SAP-ERB-BOT,vasca sostituita da Aule Blu,geometria contemporanea mancante

@@ -14,3 +14,6 @@ Giardino Botanico Sperimentale,superficie circa,8000,m2,dichiarazione istituzion
 Rettorato,altezza storica pilastri monumentali,15,m,descrizione storica riportata da Sapienza,,SAP-RETT-SCALONE,HTML,documentata
 Igiene,volume complessivo dichiarato,37700,m3,abstract studio 2023,,SAP-IRIS-1691496,HTML,documentata
 Igiene,superficie dichiarata non footprint,9475,m2,abstract studio 2023,,SAP-IRIS-1691496,HTML,documentata
+Botanica,sviluppo corpo curvilineo circa,90,m,descrizione architettonica,,SAP-ARCHIDIAP-BOT,HTML,documentata
+Botanica,piani corpo centrale,3,numero,descrizione architettonica,,SAP-ARCHIDIAP-BOT,HTML,documentata
+Botanica,piani ali laterali,2,numero,descrizione architettonica,,SAP-ARCHIDIAP-BOT,HTML,documentata

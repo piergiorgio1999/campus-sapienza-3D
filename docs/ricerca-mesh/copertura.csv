@@ -31,3 +31,6 @@ Chimica,interni pubblici,SCI-MUSEO-CHIMICA-ROMA,superficie museale approssimativ
 Cappella,rilievo architettonico,SAP-IRIS-1150402,studio 2018 con modelli 2D e 3D dichiarati,allegato riservato
 Campus,altimetria,INGV-TINITALY-11,DTM nazionale 10 m,quote locali e datum verticale non verificati
 Fisica,architettura,SAP-ARCHIDIAP-FIS,descrizione storica e riferimento a Casabella 1936,disegni originali e rilievo contemporaneo mancanti
+"Cappella","geometria","SAP-PALLADIO-63-64-V3","ovale a quattro centri; sezione trasversale cupola circolare","raggi e quote da validare; dati originali assenti"
+"Campus","rilievo architettonico","SAP-IRIS-1520478","studio pubblicato","tavole da verificare"
+"Campus","materiali e arredi","SAP-IRIS-1558602","ricognizione storica fondo CERUR","attribuzione per edificio e stato attuale da verificare"

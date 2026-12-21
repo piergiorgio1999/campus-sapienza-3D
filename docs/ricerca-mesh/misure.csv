@@ -19,3 +19,4 @@ Botanica,piani corpo centrale,3,numero,descrizione architettonica,,SAP-ARCHIDIAP
 Botanica,piani ali laterali,2,numero,descrizione architettonica,,SAP-ARCHIDIAP-BOT,HTML,documentata
 Chimica,superficie museale circa,250,m2,dichiarazione Società Chimica Italiana,,SCI-MUSEO-CHIMICA-ROMA,HTML,documentata
 Chimica,sale museali,2,numero,dichiarazione Società Chimica Italiana,,SCI-MUSEO-CHIMICA-ROMA,HTML,documentata
+"Cappella","distanza media tra ovale rilevato e teorico circa","0.02","m","confronto geometrico pubblicato","","SAP-PALLADIO-63-64-V3","97 fig. 6","documentata"

@@ -38,3 +38,5 @@ Fisica,architettura,SAP-ARCHIDIAP-FIS,descrizione storica e riferimento a Casabe
 "Medicina Legale","volumi","SAP-ARCHIDIAP-MEDLEG","articolazione volumetrica descritta","quote attuali"
 "Campus","coperture","LAZ-DBGT14-COPERTURE","specifica contorni 3D","geometrie locali non acquisite"
 "Campus","planivolumetria storica","SAP-ARCHIDIAP-CAMPUS","tavole 1985 elencate","ispezione e confronto attuale"
+"Botanica","HBIM","SAP-HBIM-BOT-2019","scostamento modello-rilievo inferiore a 3 cm per 80% punti analizzati","geometrie originali e CRS mancanti"
+"Botanica","HBIM","SAP-HBIM-BOT-2022","rilievo integrato e documentazione storica","geometrie originali e CRS mancanti"

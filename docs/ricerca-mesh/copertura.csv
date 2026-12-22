@@ -34,3 +34,7 @@ Fisica,architettura,SAP-ARCHIDIAP-FIS,descrizione storica e riferimento a Casabe
 "Cappella","geometria","SAP-PALLADIO-63-64-V3","ovale a quattro centri; sezione trasversale cupola circolare","raggi e quote da validare; dati originali assenti"
 "Campus","rilievo architettonico","SAP-IRIS-1520478","studio pubblicato","tavole da verificare"
 "Campus","materiali e arredi","SAP-IRIS-1558602","ricognizione storica fondo CERUR","attribuzione per edificio e stato attuale da verificare"
+"Farmacologia","volumi e terreno","SAP-ARCHIDIAP-FARMACOL","quattro corpi e dislivello storico","rilievo attuale"
+"Medicina Legale","volumi","SAP-ARCHIDIAP-MEDLEG","articolazione volumetrica descritta","quote attuali"
+"Campus","coperture","LAZ-DBGT14-COPERTURE","specifica contorni 3D","geometrie locali non acquisite"
+"Campus","planivolumetria storica","SAP-ARCHIDIAP-CAMPUS","tavole 1985 elencate","ispezione e confronto attuale"

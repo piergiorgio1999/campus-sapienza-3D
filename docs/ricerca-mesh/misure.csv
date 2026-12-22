@@ -22,3 +22,4 @@ Chimica,sale museali,2,numero,dichiarazione Società Chimica Italiana,,SCI-MUSEO
 "Cappella","distanza media tra ovale rilevato e teorico circa","0.02","m","confronto geometrico pubblicato","","SAP-PALLADIO-63-64-V3","97 fig. 6","documentata"
 "Farmacologia","dislivello originario circa","6","m","descrizione architettonica","","SAP-ARCHIDIAP-FARMACOL","HTML","documentata"
 "Farmacologia","corpi volumetrici","4","numero","descrizione architettonica","","SAP-ARCHIDIAP-FARMACOL","HTML","documentata"
+"Botanica","soglia scostamento modello-rilievo per 80% punti analizzati","0.03","m","confronto pubblicato; scostamento inferiore alla soglia","","SAP-HBIM-BOT-2019","HTML sezione 4","documentata"

@@ -42,3 +42,5 @@ Fisica,architettura,SAP-ARCHIDIAP-FIS,descrizione storica e riferimento a Casabe
 "Botanica","HBIM","SAP-HBIM-BOT-2022","rilievo integrato e documentazione storica","geometrie originali e CRS mancanti"
 "Campus","altimetria","CNR-HRDTM5M-13","DTM nazionale 5 m dichiarato","Raster locale e datum non verificati"
 "Campus","provenienza altimetrica","CNR-HRDTM5M-13-MASK","Maschera delle fonti e periodi dichiarata","Intersezione campus non eseguita"
+"Campus","altimetria e vegetazione","SAP-ATMOS-2024-347","Quota dichiarata 45 m s.l.m.; cartografia vegetazione descritta","Datum e accuratezza ignoti; non quota uniforme; figura non acquisita"
+"Campus","cartografia storica","LAZ-DBGT14-SHP","Metadati DBGT 2014","Geometrie locali non acquisite; confronto 2020 mancante"

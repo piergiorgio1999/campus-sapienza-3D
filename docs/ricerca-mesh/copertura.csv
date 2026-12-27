@@ -40,3 +40,5 @@ Fisica,architettura,SAP-ARCHIDIAP-FIS,descrizione storica e riferimento a Casabe
 "Campus","planivolumetria storica","SAP-ARCHIDIAP-CAMPUS","tavole 1985 elencate","ispezione e confronto attuale"
 "Botanica","HBIM","SAP-HBIM-BOT-2019","scostamento modello-rilievo inferiore a 3 cm per 80% punti analizzati","geometrie originali e CRS mancanti"
 "Botanica","HBIM","SAP-HBIM-BOT-2022","rilievo integrato e documentazione storica","geometrie originali e CRS mancanti"
+"Campus","altimetria","CNR-HRDTM5M-13","DTM nazionale 5 m dichiarato","Raster locale e datum non verificati"
+"Campus","provenienza altimetrica","CNR-HRDTM5M-13-MASK","Maschera delle fonti e periodi dichiarata","Intersezione campus non eseguita"

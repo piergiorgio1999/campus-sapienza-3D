@@ -24,3 +24,6 @@ Chimica,sale museali,2,numero,dichiarazione Società Chimica Italiana,,SCI-MUSEO
 "Farmacologia","corpi volumetrici","4","numero","descrizione architettonica","","SAP-ARCHIDIAP-FARMACOL","HTML","documentata"
 "Botanica","soglia scostamento modello-rilievo per 80% punti analizzati","0.03","m","confronto pubblicato; scostamento inferiore alla soglia","","SAP-HBIM-BOT-2019","HTML sezione 4","documentata"
 "Campus","quota dichiarata nello studio aerobiologico","45","m","descrizione area di studio; non caposaldo","","SAP-ATMOS-2024-347","HTML sezione 2.1","documentata"
+"Fisiologia","livelli descritti","5","numero","descrizione architettonica; epoca del rilievo non specificata","","SAP-ARCHIDIAP-FISIO","HTML","documentata"
+"Matematica","dimensione maggiore vetrata storica","10.58","m","descrizione vetrata originaria distrutta nel 1943","","SAP-ARCHIDIAP-MAT","HTML","documentata"
+"Matematica","dimensione minore vetrata storica","4.56","m","descrizione vetrata originaria distrutta nel 1943","","SAP-ARCHIDIAP-MAT","HTML","documentata"

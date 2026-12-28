@@ -1,0 +1,7 @@
+# Rivalidazione dell'inventario DSDRA — 28 dicembre 2026
+
+L'iterazione delle 07:03 ha trovato un collegamento PDF non ancora salvato. Il volume è direttamente leggibile nella [copia istituzionale DSDRA](https://dsdra.web.uniroma1.it/sites/default/files/allegati/Inventario_completo_sito_15-7-21_low.pdf), 292 pagine. Il frontespizio e i dati editoriali 2021 corrispondono alla scheda [SAP-IRIS-1556200](https://iris.uniroma1.it/handle/11573/1556200), indicizzata: stessi autori, stesso ISBN elettronico 978-88-5491-154-3. La copia PDF dichiara Creative Commons 3.0 senza precisare la variante nella pagina editoriale.
+
+Non è un nuovo rilievo indipendente: è il volume che contiene il contributo già censito nel corpus. Si conserva l'identificativo esistente e si aggiorna la relativa nota con il collegamento verificato. Il volume raccoglie prevalentemente materiale didattico relativo a numerosi complessi del territorio; non è accertata qui la pertinenza delle singole tavole alla Città universitaria, né la corrispondenza con gli edifici attuali.
+
+Commit fonti.csv: 7f9bd1213a93cd5e8a9daefd081825cfd78415e3. Nessuna fonte duplicata, nessuna misura nuova. Nessuna tavola o dato personale copiato; nessun accesso a materiale riservato. Totali invariati: 80 fonti, 28 misure, 74 coperture. Riconciliazione ancora incompleta. Nessuna modifica alla mesh o a main, digest, scope-guard e CI non eseguiti.

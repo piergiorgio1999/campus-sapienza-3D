@@ -177,7 +177,7 @@
 "SAP-MAT-ARCH-1995","2026-12-22 22:58","URL_GIA_REGISTRATO","SAP-MAT-ARCH","URL della pubblicazione coincide, anche con diversa ancora; non prova che ogni dato storico sia presente."
 "SAP-MAT-GETTY-2K7KXV","2026-12-24 09:55","ALIAS_RICONCILIATO","SAP-EDIT-9788893772334","Identificativo 2K7KXV e titolo verificati nel catalogo Getty https://www.getty.edu/publications-reports/item/2K7KXV; stessa opera di Salvo, non fonte indipendente; metadati indicizzati, PDF non acquisito."
 "SAP-MAT-RICERCA-2020","2026-12-22 11:58","DA_RICONCILIARE","","Link storico disponibile; fonte/dato non riconciliato."
-"SAP-NCLAB-GIS-BIM","2026-12-27 15:56","DA_RICONCILIARE","","Identificativo senza link recuperato; verificare cronologia e fonte."
+"SAP-NCLAB-GIS-BIM","2026-12-27 15:56","ID_FONTE_PRESENTE","SAP-NCLAB-GIS-BIM","Scheda istituzionale Next City Lab coerente con nome e metodologia descritti nella cronologia. Solo riferimento metodologico, nessun dato o modello specifico acquisito."
 "SAP-PALLADIO-63-64-V3","2026-12-21 13:01","ID_FONTE_PRESENTE","SAP-PALLADIO-63-64-V3","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-PDTA-CARTOTECA","2026-12-23 08:59","ID_FONTE_PRESENTE","SAP-PDTA-CARTOTECA","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-PM-6639","2026-12-24 17:56","ID_FONTE_PRESENTE","SAP-PM-6639","ID esatto in fonti.csv; verificare contenuto storico se necessario."

@@ -117,7 +117,7 @@
 "SAP-BIB-SPANO-UNIROMA","2026-12-24 15:59","ID_FONTE_PRESENTE","SAP-BIB-SPANO-UNIROMA","Recuperata scheda bibliografica in inventario Sapienza, non acquisita opera originale."
 "SAP-BOT-ARCHIDIAP","2026-12-24 04:03","ALIAS_RICONCILIATO","SAP-ARCHIDIAP-BOT","Estratto del rapporto storico e scheda ArchiDiAP coincidono per edificio, autore e descrizione architettonica; fonte già presente."
 "SAP-BOT-DBA","2026-12-24 04:03","ID_FONTE_PRESENTE","SAP-BOT-DBA","Estratto originario del 24/12 e pagina istituzionale sul patrimonio culturale coincidono nel riferimento storico alle serre. Inseriti solo metadati generali, nessuna nuova geometria."
-"SAP-BOT-ERB2024","2026-12-24 04:03","DA_RICONCILIARE","","Identificativo senza link recuperato; verificare cronologia e fonte."
+"SAP-BOT-ERB2024","2026-12-24 04:03","ALIAS_RICONCILIATO","SAP-ERB-BOT","Scheda istituzionale Erbario L'Istituto di Botanica del 14 dicembre 2024 identificata dal tema e anno nell'estratto storico; già registrata con identificativo SAP-ERB-BOT. Nessuna nuova fonte indipendente."
 "SAP-BSS-2025","2026-12-27 09:55","ID_FONTE_PRESENTE","SAP-BSS-2025","Titolo, anno e pagina Sapienza verificati il 29/12; aggiunto il riferimento bibliografico generale. Nessuna tavola o dato metrico acquisito."
 "SAP-CAMPUS-MAP","2026-12-23 16:59","ID_FONTE_PRESENTE","SAP-CAMPUS-MAP","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-CAMPUS-MAP-CU","2026-12-26 02:01","DA_RICONCILIARE","","Identificativo senza link recuperato; verificare cronologia e fonte."

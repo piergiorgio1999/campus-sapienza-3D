@@ -163,7 +163,7 @@
 "SAP-IRIS-1691496","2026-12-22 19:56","ID_FONTE_PRESENTE","SAP-IRIS-1691496","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-IRIS-1735974","2026-12-22 15:03","ID_FONTE_PRESENTE","SAP-IRIS-1735974","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-IRIS-AMERICAN-2022","2026-12-26 20:03","ID_FONTE_PRESENTE","SAP-IRIS-AMERICAN-2022","ID esatto in fonti.csv; verificare contenuto storico se necessario."
-"SAP-IRIS-LUCIBELLO-2019-FIS","2026-12-26 00:02","DA_RICONCILIARE","SAP-PALLADIO-63-64-V3","Possibile riferimento specifico alla fig. 4 p. 136 del PDF IRIS Lucibello 2019 già registrato; link storico non recuperato; non duplicare il PDF. Nessuna tavola copiata."
+"SAP-IRIS-LUCIBELLO-2019-FIS","2026-12-26 00:02","ALIAS_RICONCILIATO","SAP-PALLADIO-63-64-V3","La descrizione storica corrisponde al fascicolo Palladio 63-64 (2019), già registrato con il medesimo PDF IRIS Lucibello_Il design_2019. Riconciliazione a livello di fascicolo; non attribuire automaticamente il contributo a Lucibello. Nessuna tavola o geometria acquisita."
 "SAP-IRIS-MAT-ENERGY","2026-12-24 03:02","DA_RICONCILIARE","","Link storico disponibile; fonte/dato non riconciliato."
 "SAP-IRIS-MAT-SALVO-2022","2026-12-25 09:59","ALIAS_RICONCILIATO","SAP-EDIT-9788893772334","Il rapporto storico del 25/12 dichiara esplicitamente che si tratta di copia alternativa della monografia già censita; nessuna duplicazione bibliografica."
 "SAP-IRIS-MAT-SALVO2015","2026-12-24 03:02","ID_FONTE_PRESENTE","SAP-IRIS-MAT-SALVO2015","ID esatto in fonti.csv; verificare contenuto storico se necessario."

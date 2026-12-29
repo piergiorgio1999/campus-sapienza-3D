@@ -136,7 +136,7 @@
 "SAP-DSDRA-ARCH-DISEGNI","2026-12-27 09:01","ID_FONTE_PRESENTE","SAP-DSDRA-ARCH-DISEGNI","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-DSDRA-LIRALAB","2026-12-27 14:03","ID_FONTE_PRESENTE","SAP-DSDRA-LIRALAB","Denominazione del laboratorio e attività metodologiche confermate sul sito ufficiale; nuovo riferimento registrato, non dataset del campus."
 "SAP-DSDRA-MAT-2018","2026-12-22 22:58","ALIAS_RICONCILIATO","SAP-IRIS-1556342","Identico titolo del contributo di Simona Salvo del 2018, pp. 69–70, nel volume Ricerche 2013-2018, ISBN 9788849236217, confermato dalla scheda IRIS. PDF storico DSDRA non accessibile; nessuna nuova misura."
-"SAP-DSDRA-MAT2018","2026-12-24 03:02","DA_RICONCILIARE","SAP-IRIS-1556342","Il link storico rinvia all’intero volume Ricerche 2013-2018, che contiene il capitolo già in IRIS; volume integrale non verificato e non assimilabile automaticamente al singolo capitolo."
+"SAP-DSDRA-MAT2018","2026-12-24 03:02","ID_FONTE_PRESENTE","SAP-DSDRA-MAT2018","Riferimento bibliografico al volume identificato per titolo, ISBN e catalogo istituzionale; capitolo Salvo già presente SAP-IRIS-1556342. Volume non acquisito, dati e tavole non verificati."
 "SAP-DST-AEROFOTO","2026-12-25 01:01","ID_FONTE_PRESENTE","SAP-DST-AEROFOTO","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-DST-ARCH-MICHELUCCI","2026-12-21 23:58","ID_FONTE_PRESENTE","SAP-DST-ARCH-MICHELUCCI","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-EDIT-9788893772334","2026-12-24 07:55","ID_FONTE_PRESENTE","SAP-EDIT-9788893772334","ID esatto in fonti.csv; verificare contenuto storico se necessario."

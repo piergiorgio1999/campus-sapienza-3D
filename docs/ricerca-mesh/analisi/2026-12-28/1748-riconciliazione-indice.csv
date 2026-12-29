@@ -28,7 +28,7 @@
 "LAZ-DBGT14-MN-MAU","2026-12-27 18:03","DA_RICONCILIARE","","Identificativo senza link recuperato; verificare cronologia e fonte."
 "LAZ-DBGT14-MN-MAU-A","2026-12-24 11:01","DA_RICONCILIARE","","Identificativo senza link recuperato; verificare cronologia e fonte."
 "LAZ-DBGT14-MNMAU","2026-12-26 22:55","DA_RICONCILIARE","","Link storico disponibile; fonte/dato non riconciliato."
-"LAZ-DBGT14-MNMAU-A","2026-12-23 00:00","DA_RICONCILIARE","","Link storico disponibile; fonte/dato non riconciliato."
+"LAZ-DBGT14-MNMAU-A","2026-12-23 00:00","ID_FONTE_PRESENTE","LAZ-DBGT14-MNMAU-A","Scheda RNDT rivalidata; commit 1c5031c568a22926f95f1c59ef4c59febbf02def; nessuna geometria locale acquisita."
 "LAZ-DBGT14-MNMAU-P","2026-12-23 00:00","ID_FONTE_PRESENTE","LAZ-DBGT14-MNMAU-P","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "LAZ-DBGT14-SHP","2026-12-24 02:02","ID_FONTE_PRESENTE","LAZ-DBGT14-SHP","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "LAZ-DBGT20-SHP","2026-12-21 22:56","ID_FONTE_PRESENTE","LAZ-DBGT20-SHP","ID esatto in fonti.csv; verificare contenuto storico se necessario."

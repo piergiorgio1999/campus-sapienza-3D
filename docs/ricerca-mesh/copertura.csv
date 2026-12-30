@@ -111,3 +111,4 @@ Fisica,architettura,SAP-ARCHIDIAP-FIS,descrizione storica e riferimento a Casabe
 "Campus","altimetria DSM","MASE-LAZ-DSM-LAST-2M","Scheda istituzionale verificata; nessun raster locale","Copertura locale e datum verticale non verificati"
 "Campus","catalogo cartografico","ROM-GEOROMA-SIT","documentazione istituzionale","layer locali, CRS e licenza da verificare"
 "Campus","catalogo cartografico","ROMA-GEOROMA-PORTAL","documentazione istituzionale","layer locali, CRS e licenza da verificare"
+"Campus","progetto cartografico","ROM-GEOROMA-PRG1163632","Programma di acquisizione geospaziale e BIM","Disponibilita effettiva dei prodotti e metadati metrici non verificata"

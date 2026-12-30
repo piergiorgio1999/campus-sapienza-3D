@@ -107,3 +107,5 @@ Fisica,architettura,SAP-ARCHIDIAP-FIS,descrizione storica e riferimento a Casabe
 "Generale","metodologia","SAP-HBIM-33430","Programma didattico generale HBIM; comunicazione del livello di affidabilità dei modelli.","Nessun dato o modello specifico acquisito."
 "Generale","normativa tecnica","ITA-DBGT-SPEC-2011-P2","Estremi dell'atto nazionale verificati in Gazzetta Ufficiale; coincide con il riferimento storico del 26/12 ore 05:04.","Nessun dato locale acquisito; nessuna verifica della disponibilità dei dati regionali."
 "Campus","patrimonio monumentale","LAZ-DBGT14-MNMAU-A","Scheda RNDT poligonale MN_MAU","Geometrie locali, licenza e CRS effettivo non verificati"
+"Campus","altimetria DSM","MASE-LAZ-DSM-LAST-1M","Scheda istituzionale verificata; nessun raster locale","Copertura locale e datum verticale non verificati"
+"Campus","altimetria DSM","MASE-LAZ-DSM-LAST-2M","Scheda istituzionale verificata; nessun raster locale","Copertura locale e datum verticale non verificati"

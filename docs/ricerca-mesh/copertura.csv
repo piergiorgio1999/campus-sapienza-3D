@@ -109,3 +109,5 @@ Fisica,architettura,SAP-ARCHIDIAP-FIS,descrizione storica e riferimento a Casabe
 "Campus","patrimonio monumentale","LAZ-DBGT14-MNMAU-A","Scheda RNDT poligonale MN_MAU","Geometrie locali, licenza e CRS effettivo non verificati"
 "Campus","altimetria DSM","MASE-LAZ-DSM-LAST-1M","Scheda istituzionale verificata; nessun raster locale","Copertura locale e datum verticale non verificati"
 "Campus","altimetria DSM","MASE-LAZ-DSM-LAST-2M","Scheda istituzionale verificata; nessun raster locale","Copertura locale e datum verticale non verificati"
+"Campus","catalogo cartografico","ROM-GEOROMA-SIT","documentazione istituzionale","layer locali, CRS e licenza da verificare"
+"Campus","catalogo cartografico","ROMA-GEOROMA-PORTAL","documentazione istituzionale","layer locali, CRS e licenza da verificare"

@@ -101,7 +101,7 @@
 "SAP-ARCHIDIAP-CAMPUS-TAV","2026-12-22 17:57","DA_RICONCILIARE","SAP-ARCHIDIAP-CAMPUS","Stesso URL storico di SAP-CAMPUS-TAV-1985, allegato del record ArchiDiAP già registrato; non acquisito, contenuto non validato."
 "SAP-ARCHIDIAP-CAPPELLA","2026-12-21 13:01","ID_FONTE_PRESENTE","SAP-ARCHIDIAP-CAPPELLA","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-ARCHIDIAP-CHIM","2026-12-21 12:02","ID_FONTE_PRESENTE","SAP-ARCHIDIAP-CHIM","ID esatto in fonti.csv; verificare contenuto storico se necessario."
-"SAP-ARCHIDIAP-CU","2026-12-24 19:59","DA_RICONCILIARE","SAP-ARCHIDIAP-CAMPUS","Probabile alias della scheda storica ArchiDiAP sulla Città Universitaria; URL specifico non recuperato. Non duplicare senza conferma."
+"SAP-ARCHIDIAP-CU","2026-12-24 19:59","DA_RICONCILIARE","SAP-ARCHIDIAP-CAMPUS","31/12/2026: scheda canonica rivalidata (https://archidiap.com/opera/citta-universitaria-di-roma/), Rosati, 15/11/2023, modifica 13/12/2023; URL storico originale non recuperato. Alias candidato, non confermato; nessuna nuova fonte o misura."
 "SAP-ARCHIDIAP-DOPOLAVORO","2026-12-22 17:57","ID_FONTE_PRESENTE","SAP-ARCHIDIAP-DOPOLAVORO","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-ARCHIDIAP-FARMACOL","2026-12-21 12:02","ID_FONTE_PRESENTE","SAP-ARCHIDIAP-FARMACOL","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "SAP-ARCHIDIAP-FISIO","2026-12-21 12:02","ID_FONTE_PRESENTE","SAP-ARCHIDIAP-FISIO","ID esatto in fonti.csv; verificare contenuto storico se necessario."

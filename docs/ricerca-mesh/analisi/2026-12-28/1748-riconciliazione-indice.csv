@@ -10,7 +10,7 @@
 "CU013-HIST-VOL-1935","2026-12-27 20:05","MISURA_STORICA_GIA_REGISTRATA","SAP-PM-6639 / Fisica, volume storico","Raccordo verificato nel rapporto 1533."
 "ENEA-RSE-501-DBGT","2026-12-27 02:04","DA_RICONCILIARE","","Identificativo senza link recuperato; verificare cronologia e fonte."
 "GETTY-KIM-MAT-2018","2026-12-25 09:59","ID_FONTE_PRESENTE","GETTY-KIM-MAT-2018","Riferimento ricostruito e verificato sul PDF ufficiale Getty; nessun dato metrico attuale."
-"ICCD-AFN-WEBGIS","2026-12-25 19:59","DA_RICONCILIARE","","Guida ufficiale ICCD conferma il fondo storico Aerofototeca Nazionale (https://fotografia.cultura.gov.it/iccd/guide/IT-ICCD-GUI001-0001-000026); non verificata la pagina specifica WebGIS della citazione storica né acquisiti indici o immagini. Riferimento generale, non copertura verificata."
+"ICCD-AFN-WEBGIS","2026-12-25 19:59","DA_RICONCILIARE","","2027-01-01: URL del servizio confermato da avviso ICCD 19/06/2026 (https://iccd.cultura.gov.it/it/620/avvisi/5477/avviso-di-sospensione-estiva-del-servizio-di-fruizione-e-consultazione) e pagina istituzionale https://www.iccd.beniculturali.it/it/fotografia/consultazione-online; metadati archivistici soltanto, nessuna copertura locale o licenza verificata. Non integrato come evidenza metrica."
 "INGV-TINITALY-11","2026-12-25 18:55","ID_FONTE_PRESENTE","INGV-TINITALY-11","ID esatto in fonti.csv; verificare contenuto storico se necessario."
 "ITA-DBGT-SPEC-2011-P2","2026-12-26 05:04","ID_FONTE_PRESENTE","ITA-DBGT-SPEC-2011-P2","Decreto 10/11/2011 e pubblicazione GU 27/02/2012 verificati; solo riferimento bibliografico generale, nessun dato locale."
 "LAZ-CTRN14-TIF","2026-12-22 02:04","ID_FONTE_PRESENTE","LAZ-CTRN14-TIF","ID esatto in fonti.csv; verificare contenuto storico se necessario."

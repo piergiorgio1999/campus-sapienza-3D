@@ -114,3 +114,4 @@ Fisica,architettura,SAP-ARCHIDIAP-FIS,descrizione storica e riferimento a Casabe
 "Campus","progetto cartografico","ROM-GEOROMA-PRG1163632","Programma di acquisizione geospaziale e BIM","Disponibilita effettiva dei prodotti e metadati metrici non verificata"
 "Campus","progetto cartografico","ROM-PNMETRO-V6-2026","Pagina interna 12 (PDF 18): involucri LoD2 e restituzione 2D/3D previsti","Prodotti effettivi, copertura locale, CRS, precisione e licenza non verificati"
 "Campus","bibliografia storico-architettonica","SAP-IRIS-1689292","Studio Salvo 2023 sulla successione delle trasformazioni storiche del complesso.","Nessuna geometria o misura acquisita; non utilizzabile come rilievo."
+Campus,storia architettonica,SAP-IRIS-1742924,metadati bibliografici e abstract,nessuna evidenza metrica acquisita
